@@ -1,0 +1,1 @@
+global.Nplayers += 1;

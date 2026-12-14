@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"colores",
+  "name":"colores",
+  "parent":{
+    "name":"IMPOSTOR",
+    "path":"IMPOSTOR.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
