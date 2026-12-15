@@ -1,4 +1,9 @@
-if(global.subjectN == 0){
+randomise();
+
+global.subjectN = irandom_range(1,7);
+
+
+if(global.subjectN == 7){
 
 global.Tema = "Lugares";
 
@@ -93,4 +98,4 @@ global.content = ["Casamiento", "Cumpleaños", "Navidad", "Carnaval", "Egreso", 
 				
 }
 	
-irandom_range(1, global.Nplayers);
+global.subjectix = irandom_range(0,array_length(global.content));

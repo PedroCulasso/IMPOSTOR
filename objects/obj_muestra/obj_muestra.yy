@@ -1,16 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_drawNI_1",
+  "%Name":"obj_muestra",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":64,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_drawNI_1",
+  "name":"obj_muestra",
   "overriddenProperties":[],
   "parent":{
-    "name":"Impostores",
-    "path":"folders/rm_seleccionarmodo/Objetos/Impostores.yy",
+    "name":"rm_mustra",
+    "path":"folders/rm_mustra.yy",
   },
   "parentObjectId":null,
   "persistent":false,
