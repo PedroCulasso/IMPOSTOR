@@ -14,6 +14,7 @@
     {"name":"inst_42DB0869","path":"rooms/rm_selecionar/rm_selecionar.yy",},
     {"name":"inst_11EF17C4","path":"rooms/rm_selecionar/rm_selecionar.yy",},
     {"name":"inst_44BDC22F","path":"rooms/rm_selecionar/rm_selecionar.yy",},
+    {"name":"inst_44FB1680","path":"rooms/rm_selecionar/rm_selecionar.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -26,6 +27,7 @@
         {"$GMRInstance":"v4","%Name":"inst_42DB0869","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_42DB0869","objectId":{"name":"obj_drawNI","path":"objects/obj_drawNI/obj_drawNI.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":480.0,"y":640.0,},
         {"$GMRInstance":"v4","%Name":"inst_11EF17C4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_11EF17C4","objectId":{"name":"obj_plusimp","path":"objects/obj_plusimp/obj_plusimp.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.2,"scaleY":1.0,"x":576.0,"y":512.0,},
         {"$GMRInstance":"v4","%Name":"inst_44BDC22F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_44BDC22F","objectId":{"name":"obj_minusimp","path":"objects/obj_minusimp/obj_minusimp.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.28,"scaleY":1.0,"x":800.0,"y":608.0,},
+        {"$GMRInstance":"v4","%Name":"inst_44FB1680","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_44FB1680","objectId":{"name":"obj_siguiente","path":"objects/obj_siguiente/obj_siguiente.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":1696.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
         {"$GMRTextItem":"v3","%Name":"text_4D22C7D6","alignment":0,"charSpacing":0.0,"colour":4278190080,"fontId":{"name":"fnt_game","path":"fonts/fnt_game/fnt_game.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_4D22C7D6","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":5.298507,"scaleY":5.3636365,"text":"Players :","wrap":false,"x":32.0,"y":256.0,},

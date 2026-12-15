@@ -99,3 +99,19 @@ global.content = ["Casamiento", "Cumpleaños", "Navidad", "Carnaval", "Egreso", 
 }
 	
 global.subjectix = irandom_range(0,array_length(global.content));
+
+
+global.orden = [];
+
+
+
+ playern = global.Nplayers - global.Impostors;
+ playernR = 0 ;
+
+playeri = global.Impostors;
+playeriR = 0;
+
+
+
+
+

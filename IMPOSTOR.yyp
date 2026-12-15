@@ -40,6 +40,7 @@
     {"id":{"name":"obj_play","path":"objects/obj_play/obj_play.yy",},},
     {"id":{"name":"obj_plusimp","path":"objects/obj_plusimp/obj_plusimp.yy",},},
     {"id":{"name":"obj_plusplayer","path":"objects/obj_plusplayer/obj_plusplayer.yy",},},
+    {"id":{"name":"obj_siguiente","path":"objects/obj_siguiente/obj_siguiente.yy",},},
     {"id":{"name":"obj_volverP","path":"objects/obj_volverP/obj_volverP.yy",},},
     {"id":{"name":"rm_muestra","path":"rooms/rm_muestra/rm_muestra.yy",},},
     {"id":{"name":"rm_principal","path":"rooms/rm_principal/rm_principal.yy",},},
@@ -49,9 +50,9 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_muestra","path":"rooms/rm_muestra/rm_muestra.yy",},},
     {"roomId":{"name":"rm_principal","path":"rooms/rm_principal/rm_principal.yy",},},
     {"roomId":{"name":"rm_selecionar","path":"rooms/rm_selecionar/rm_selecionar.yy",},},
+    {"roomId":{"name":"rm_muestra","path":"rooms/rm_muestra/rm_muestra.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
