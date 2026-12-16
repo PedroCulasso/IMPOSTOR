@@ -1,5 +1,7 @@
 var checkPoI = turn mod 2;
 var par = true;
+
+
 var ind =0;
 ind = global.orden[indx]
 
@@ -41,3 +43,10 @@ Linea2 = "Descubre la palabra y que no te descubran!";
 
 
 }
+
+if(ind ==2){
+
+room_goto(rm_principal);
+
+}
+

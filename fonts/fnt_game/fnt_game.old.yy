@@ -119,8 +119,8 @@
   "maintainGms1Font":false,
   "name":"fnt_game",
   "parent":{
-    "name":"IMPOSTOR",
-    "path":"IMPOSTOR.yyp",
+    "name":"rm_principal",
+    "path":"folders/rm_principal.yy",
   },
   "pointRounding":0,
   "ranges":[

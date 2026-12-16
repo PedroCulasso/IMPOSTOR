@@ -11,8 +11,8 @@
   "name":"obj_muestra",
   "overriddenProperties":[],
   "parent":{
-    "name":"rm_mustra",
-    "path":"folders/rm_mustra.yy",
+    "name":"rm_muestra",
+    "path":"folders/rm_muestra.yy",
   },
   "parentObjectId":null,
   "persistent":false,

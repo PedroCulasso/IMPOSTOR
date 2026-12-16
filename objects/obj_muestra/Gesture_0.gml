@@ -1,3 +1,5 @@
+array_push(global.orden,2)
+
 if(stoque== true){
 
 turn +=1;
@@ -9,5 +11,8 @@ indx += .5;
 stoque = true;
 
 }
+
+
+
 
 

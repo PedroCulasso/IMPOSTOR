@@ -1,7 +1,7 @@
 randomise();
 
-global.subjectN = irandom_range(1,7);
-
+//global.subjectN = irandom_range(1,7);
+//global.subjectN = 5;
 
 if(global.subjectN == 7){
 
