@@ -12,3 +12,4 @@ Linea1 = "";
 
 Linea2 = "";
 
+txtbtn = "";

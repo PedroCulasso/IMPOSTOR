@@ -19,15 +19,37 @@ if(checkPoI == 0){
 	
 if(par == true){
 
-	Linea1="Toque 2 veces para continuar";
-	Linea2 = "";
+if(global.idioma==1){
+
+	Linea1="";
+	Linea2 = "Pase al siguinte jugador";
+
+
+}
+
+if(global.idioma ==2){
+
+	Linea1="";
+	Linea2 = "Pass to the next player";
+
+}
 
 }else{
 
 
 if(ind == 0){
 
+if(global.idioma ==1){
+
 Linea1 = "Lugareño" ;
+
+}
+
+if(global.idioma ==2){
+
+Linea1 = "Local" ;
+
+}
 
 Linea2 = global.content [global.subjectix];
 
@@ -35,9 +57,21 @@ Linea2 = global.content [global.subjectix];
 
 if(ind == 1){
 
+if(global.idioma = 1){
+
 Linea1 = "Impostor" ;
 
 Linea2 = "Descubre la palabra y que no te descubran!";
+
+}
+
+if(global.idioma = 2){
+
+Linea1 = "Impostor" ;
+
+Linea2 = "Discover the word, and don’t\n let yourself be discovered!";
+
+}
 
 }
 
@@ -50,3 +84,34 @@ room_goto(rm_principal);
 
 }
 
+
+
+if(stoque == false){
+
+if(global.idioma ==1){
+
+txtbtn ="Toque 2 veces para pasar!";
+
+}
+
+if(global.idioma ==2){
+
+txtbtn ="Tap twice to pass the turn!";
+
+}
+
+}else{
+
+if(global.idioma ==1){
+
+txtbtn ="Toque 1 vez para pasar!";
+
+}
+
+if(global.idioma ==2){
+
+txtbtn ="Tap once to pass the turn!";
+
+}
+
+}
