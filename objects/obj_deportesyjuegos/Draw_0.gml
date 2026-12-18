@@ -3,4 +3,4 @@ draw_self();
 draw_set_halign(fa_center);
 draw_set_valign(fa_center);
 
-draw_text_transformed(x, y + txta -4 ,txt,2,2,0)
+draw_text_transformed(x, y + txta -4 ,txt,1,1,0)

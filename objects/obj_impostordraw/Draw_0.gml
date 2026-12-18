@@ -1,0 +1,1 @@
+draw_text_transformed(x,y,txt,2,2,0)

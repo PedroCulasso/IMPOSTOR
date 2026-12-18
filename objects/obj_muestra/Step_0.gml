@@ -22,7 +22,7 @@ if(par == true){
 if(global.idioma==1){
 
 	Linea1="";
-	Linea2 = "Pase al siguinte jugador";
+	Linea2 = "Pase al siguiente jugador";
 
 
 }
@@ -69,7 +69,7 @@ if(global.idioma = 2){
 
 Linea1 = "Impostor" ;
 
-Linea2 = "Discover the word, and don’t\n let yourself be discovered!";
+Linea2 = "Discover the word, and don't\n let yourself be discovered!";
 
 }
 
@@ -113,5 +113,16 @@ if(global.idioma ==2){
 txtbtn ="Tap once to pass the turn!";
 
 }
+
+}
+
+
+if(global.apariencialL == true){
+
+image_index =1
+
+}else{
+
+image_index = 3;
 
 }

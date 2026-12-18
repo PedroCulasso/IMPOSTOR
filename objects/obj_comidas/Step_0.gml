@@ -1,12 +1,33 @@
 if(global.subjectN == 1){
 
+
+if(global.apariencialL == true){
+
 image_index = 0;
-txta = 5;
 
 }else{
 
+image_index = 2;
+
+}
+
+txta= 5;
+
+}else{
+
+
+if(global.apariencialL == true){
+
 image_index = 1;
-txta = 0;
+
+}else{
+
+image_index = 3;
+
+}
+
+
+txta= 0;
 
 }
 
