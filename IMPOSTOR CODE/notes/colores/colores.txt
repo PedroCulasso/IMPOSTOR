@@ -1,0 +1,3 @@
+bordo:rgb(122, 31, 31)
+
+blanco:f1e6cd

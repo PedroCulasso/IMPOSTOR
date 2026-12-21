@@ -1,0 +1,1 @@
+global.Impostors += 1;
